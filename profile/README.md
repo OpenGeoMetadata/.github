@@ -1,30 +1,21 @@
-## Hi there 👋
+# Welcome to OpenGeoMetadata!
 
+🌐 We are a **geospatial metadata sharing community**.
 
-# Welcome to the OpenGeoMetadata organization
+The repositories in this organization can contain both metadata and code. To share your metadata with the community, [add custom properties](https://docs.github.com/en/organizations/managing-organization-settings/managing-custom-properties-for-repositories-in-your-organization#adding-custom-properties) to your repository indicating the metadata schema(s) used:
 
-To learn more about OpenGeoMetadata, visit https://opengeometadata.org
+- [`Aardvark`](https://github.com/orgs/OpenGeoMetadata/repositories?q=props.supported_schemas%3AAardvark) - includes metadata in the [OGM Aardvark schema](https://opengeometadata.org/ogm-aardvark)
 
-Metadata repositories are labeled by the type of metadata they contain:
+- [`1.0`](https://github.com/orgs/OpenGeoMetadata/repositories?q=props.supported_schemas%3A1.0) - includes metadata in the (deprecated) [GeoBlacklight 1.0 schema](https://opengeometadata.org/gbl-1.0/)
 
-- [ogm-aardvark](https://github.com/search?q=topic%3Aogm-aardvark+org%3AOpenGeoMetadata&type=Repositories) - includes metadata in the [OGM Aardvark schema](https://opengeometadata.org/ogm-aardvark)
+These properties can be used by harvesting tools like [GeoCombine](https://github.com/OpenGeoMetadata/GeoCombine) to discover and index your metadata.
 
-- [gbl-1](https://github.com/search?q=topic%3Agbl-1+org%3AOpenGeoMetadata&type=Repositories) - includes metadata in the [GeoBlacklight 1.0 schema](https://opengeometadata.org/gbl-1.0/)
+You can also add corresponding [topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) to your repository to publicly indicate its purpose. Some topics you might consider adding include:
 
-Repositories that contain code are labeled with
-- [metadata-tool](https://github.com/search?q=topic%3Ametadata-tool+org%3AOpenGeoMetadata&type=Repositories)
+- `ogm-aardvark` - indicates that the repository contains metadata in the OGM Aardvark schema
+- `gbl-1.0` - indicates that the repository contains metadata in the GeoBlacklight 1.0 schema
+- `metadata-tool` - indicates that the repository contains code for working with metadata
 
-<!--
+Finally, consider also adding an open license to your metadata repository, such as [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
 
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
-
-## Open Licenses
-
-Contributors may consider adding an open license to their metadata repositories, such as CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+To learn more about OpenGeoMetadata, visit [our website](https://opengeometadata.org/).
