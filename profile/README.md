@@ -12,8 +12,10 @@ These properties can be used by harvesting tools like [GeoCombine](https://githu
 
 You can also add corresponding [topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) to your repository to publicly indicate its purpose. Some topics you might consider adding include:
 
-- `ogm-aardvark` - indicates that the repository contains metadata in the OGM Aardvark schema
-- `gbl-1.0` - indicates that the repository contains metadata in the GeoBlacklight 1.0 schema
+- `ogm-aardvark` - indicates that the repository contains metadata in the [OGM Aardvark schema](https://opengeometadata.org/ogm-aardvark)
+- `gbl-1.0` - indicates that the repository contains metadata in the [GeoBlacklight 1.0 schema](https://opengeometadata.org/gbl-1.0/)
+- `fgdc` - indicates that the repository contains metadata in the [FGDC schema](https://www.fgdc.gov/metadata/csdgm-standard)
+- `iso19139` - indicates that the repository contains metadata in the [ISO 19139 schema](https://www.iso.org/standard/67253.html)
 - `metadata-tool` - indicates that the repository contains code for working with metadata
 
 Finally, consider also adding an open license to your metadata repository, such as [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
